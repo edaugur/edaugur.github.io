@@ -1,59 +1,124 @@
+
 const translations = {
   en: {
-    navAbout:"About",navWork:"Projects",navSkills:"Capabilities",navContact:"Contact",
-    eyebrow:"GEOGRAPHY · GIS · REMOTE SENSING",heroTitle:"Reading the Earth<br>through <em>spatial data.</em>",
-    heroLead:"I am a Geography graduate and GIS student building my practice in spatial data, geospatial technologies and satellite-based analysis.",
-    exploreWork:"Explore selected work",moreAbout:"More about me",focusLabel:"CURRENT FOCUS",focusValue:"Spatial analysis & remote sensing",scroll:"SCROLL TO EXPLORE ↓",
-    sectionAbout:"PROFILE",aboutKicker:"A geography perspective, a geospatial mindset.",aboutTitle:"Connecting places,<br><em>patterns</em> and data.",
-    aboutText:"With an academic background in Geography and ongoing studies in Geographic Information Systems, I am developing practical experience in spatial data handling, cartographic visualization and remote sensing workflows. I value clear methods, thoughtful maps and continuous learning.",
-    factEducation:"Geography graduate",factStudy:"GIS · Anadolu University",factInterest:"Earth observation & spatial analysis",
-    sectionWork:"SELECTED WORK",workKicker:"From satellite signals to spatial stories.",workTitle:"Selected <em>projects.</em>",
-    remoteSensing:"REMOTE SENSING",satelliteAnalysis:"Satellite Analysis",no2Desc:"An exploratory Google Earth Engine project using Sentinel-5P TROPOMI observations to examine nitrogen dioxide (NO₂) over New Delhi in November 2023.",trainingProject:"Training-based project",detailsToAdd:"DETAILS TO BE DOCUMENTED",
-    cartography:"CARTOGRAPHY",quakeTitle:"Global Earthquake<br><em>Distribution · 2025</em>",quakeDesc:"A QGIS cartographic visualization of 8,559 earthquakes with magnitude 4.5 and above, focused on the Pacific Ring of Fire. Data source: USGS Earthquake Catalog.",coursework:"Coursework · cartographic design",
-    spatialData:"SPATIAL DATA",hospitalTitle:"Ankara Hospital<br><em>Spatial Database</em>",hospitalDesc:"A spatial data management study bringing together QGIS and PostgreSQL/PostGIS, with a dataset containing 134 hospital records in Ankara.",databaseStudy:"Database study",
-    projectNote:"Project descriptions will be expanded with verified workflows, original maps, code and supporting materials as each case study is documented.",
-    sectionCapabilities:"CAPABILITIES",capKicker:"Tools, methods & learning.",capTitle:"Building a toolkit<br>for <em>spatial insight.</em>",
-    cap1:"QGIS · thematic mapping · spatial data visualization",cap2:"PostgreSQL · PostGIS · spatial data management",cap3:"Google Earth Engine · Sentinel-5P / TROPOMI learning project",cap4:"Satellite data · spatial analysis · geospatial workflows",
-    sectionEducation:"EDUCATION & DEVELOPMENT",educationKicker:"Grounded in geography. Growing through technology.",educationTitle:"Learning is part<br>of the <em>process.</em>",
-    edu1:"Geographic Information Systems",edu1sub:"Anadolu University · Open Education Faculty",edu2:"Introduction to Geospatial Data Analysis with ChatGPT and Google Earth Engine",edu3:"PostGIS ile Coğrafi Veri Saklama, Sorgulama ve Analizler",edu4:"Remote Sensing Fundamentals",
-    sectionContact:"CONTACT",contactKicker:"Curious about the world. Open to meaningful work.",contactTitle:"Let's map what<br><em>comes next.</em>",contactText:"I am interested in opportunities to learn, contribute and grow in GIS, spatial data and remote sensing.",getInTouch:"Get in touch",backTop:"BACK TO TOP ↑"
+    navAbout: "About",
+    navProjects: "Projects",
+    navEducation: "Education",
+    navSkills: "Skills",
+    navContact: "Contact",
+    heroEyebrow: "GEOGRAPHY · GIS · REMOTE SENSING",
+    heroTitle: "Understanding the world through <span>spatial data.</span>",
+    heroDescription: "I explore the connections between geography, geospatial technologies and the patterns shaping our world.",
+    heroButton: "Explore projects",
+    heroContact: "Get in touch ↗",
+    heroLocation: "Based in Türkiye",
+    aboutHeading: "About me",
+    aboutLead: "Geography graduate focused on understanding places, patterns and processes through geospatial technologies.",
+    aboutText: "I am a Geography graduate from Istanbul University and a Geographic Information Systems student at Anadolu University. I am developing my skills in GIS, spatial data management, remote sensing and geospatial analysis through coursework and practical projects.",
+    aboutTextTwo: "My interests include satellite imagery, spatial analysis, environmental applications and turning geographic data into clear, meaningful visual information.",
+    projectsHeading: "Selected projects",
+    projectsNote: "A growing collection of geospatial work",
+    projectOneDescription: "Exploring nitrogen dioxide patterns over New Delhi using Sentinel-5P TROPOMI satellite data.",
+    projectTwoDescription: "A cartographic visualization of 8,559 earthquakes with magnitude 4.5 and above, focusing on the Pacific Ring of Fire.",
+    projectThreeDescription: "A spatial database project involving hospital data organization and GIS-based data management.",
+    moreProjectsTitle: "More projects are on the way",
+    moreProjectsText: "This portfolio will continue to grow with new GIS, remote sensing, mapping and spatial analysis projects.",
+    moreProjectsLabel: "CONTINUOUSLY UPDATED",
+    educationHeading: "Education",
+    educationOne: "Istanbul University",
+    educationOneDetail: "Bachelor's Degree · Geography",
+    educationTwo: "Anadolu University",
+    educationTwoDetail: "Open Education Faculty · Geographic Information Systems",
+    educationCompleted: "Completed",
+    educationOngoing: "Ongoing",
+    skillsHeading: "Tools & capabilities",
+    skillsNote: "Tools and capabilities are presented in the context of my current learning and project experience.",
+    certificatesHeading: "Courses & training",
+    certificateThree: "Fundamentals of Remote Sensing",
+    inProgress: "In progress",
+    contactHeading: "Let's connect through <span>geospatial thinking.</span>",
+    contactText: "Open to learning opportunities, collaboration and conversations about GIS and remote sensing.",
+    footerText: "GEOGRAPHY · GIS · REMOTE SENSING"
   },
   tr: {
-    navAbout:"Hakkımda",navWork:"Projeler",navSkills:"Yetkinlikler",navContact:"İletişim",
-    eyebrow:"COĞRAFYA · CBS · UZAKTAN ALGILAMA",heroTitle:"Dünya'yı<br><em>mekânsal verilerle</em> okuyorum.",
-    heroLead:"Coğrafya lisans mezunuyum ve CBS öğrencisiyim. Mekânsal veri, coğrafi teknolojiler ve uydu tabanlı analiz alanlarında kendimi geliştiriyorum.",
-    exploreWork:"Projeleri keşfet",moreAbout:"Hakkımda daha fazla",focusLabel:"GÜNCEL ODAK",focusValue:"Mekânsal analiz ve uzaktan algılama",scroll:"KEŞFETMEK İÇİN KAYDIR ↓",
-    sectionAbout:"PROFİL",aboutKicker:"Coğrafi bir bakış açısı, mekânsal bir düşünce.",aboutTitle:"Mekânları, <em>örüntüleri</em><br>ve veriyi birleştirmek.",
-    aboutText:"Coğrafya alanındaki akademik altyapım ve devam ettiğim Coğrafi Bilgi Sistemleri eğitimimle; mekânsal verilerin işlenmesi, kartografik görselleştirme ve uzaktan algılama iş akışlarında uygulamalı deneyim kazanıyorum. Açık yöntemlere, nitelikli haritalara ve sürekli öğrenmeye önem veriyorum.",
-    factEducation:"Coğrafya lisans mezunu",factStudy:"CBS · Anadolu Üniversitesi",factInterest:"Yer gözlemi ve mekânsal analiz",
-    sectionWork:"SEÇİLMİŞ ÇALIŞMALAR",workKicker:"Uydu sinyallerinden mekânsal hikâyelere.",workTitle:"Öne çıkan <em>projeler.</em>",
-    remoteSensing:"UZAKTAN ALGILAMA",satelliteAnalysis:"Uydu Analizi",no2Desc:"Kasım 2023 döneminde Yeni Delhi üzerindeki azot dioksiti (NO₂) incelemek için Sentinel-5P TROPOMI gözlemlerini kullanan keşif niteliğinde bir Google Earth Engine çalışması.",
-    trainingProject:"Eğitim kapsamında proje",detailsToAdd:"AYRINTILAR GELİŞTİRİLECEK",
-    cartography:"KARTOGRAFİ",quakeTitle:"Küresel Deprem<br><em>Dağılımı · 2025</em>",quakeDesc:"Pasifik Ateş Çemberi'ne odaklanan, büyüklüğü 4,5 ve üzeri 8.559 depremin QGIS ile kartografik görselleştirmesi. Veri kaynağı: USGS Deprem Kataloğu.",coursework:"Ders çalışması · kartografik tasarım",
-    spatialData:"MEKÂNSAL VERİ",hospitalTitle:"Ankara Hastaneleri<br><em>Mekânsal Veritabanı</em>",hospitalDesc:"QGIS ve PostgreSQL/PostGIS teknolojilerini bir araya getiren, Ankara'daki 134 hastane kaydını içeren mekânsal veri yönetimi çalışması.",databaseStudy:"Veritabanı çalışması",
-    projectNote:"Her proje; doğrulanmış iş akışları, özgün haritalar, kodlar ve destekleyici materyallerle belgelendikçe genişletilecektir.",
-    sectionCapabilities:"YETKİNLİKLER",capKicker:"Araçlar, yöntemler ve öğrenme.",capTitle:"Mekânsal içgörü için<br><em>araç seti oluşturmak.</em>",
-    cap1:"QGIS · tematik haritalama · mekânsal veri görselleştirme",cap2:"PostgreSQL · PostGIS · mekânsal veri yönetimi",cap3:"Google Earth Engine · Sentinel-5P / TROPOMI eğitim projesi",cap4:"Uydu verileri · mekânsal analiz · coğrafi iş akışları",
-    sectionEducation:"EĞİTİM VE GELİŞİM",educationKicker:"Coğrafyadan güç alıyor, teknolojiyle gelişiyorum.",educationTitle:"Öğrenmek bu<br><em>sürecin parçası.</em>",
-    edu1:"Coğrafi Bilgi Sistemleri",edu1sub:"Anadolu Üniversitesi · Açıköğretim Fakültesi",edu2:"ChatGPT ve Google Earth Engine ile Coğrafi Veri Analizine Giriş",edu3:"PostGIS ile Coğrafi Veri Saklama, Sorgulama ve Analizler",edu4:"Uzaktan Algılamanın Temelleri",
-    sectionContact:"İLETİŞİM",contactKicker:"Dünyayı merak ediyorum. Anlamlı iş birliklerine açığım.",contactTitle:"Bir sonraki adımı<br><em>birlikte haritalayalım.</em>",contactText:"CBS, mekânsal veri ve uzaktan algılama alanlarında öğrenebileceğim, katkı sunabileceğim ve gelişebileceğim fırsatlarla ilgileniyorum.",getInTouch:"İletişime geç",backTop:"BAŞA DÖN ↑"
+    navAbout: "Hakkımda",
+    navProjects: "Projeler",
+    navEducation: "Eğitim",
+    navSkills: "Yetkinlikler",
+    navContact: "İletişim",
+    heroEyebrow: "COĞRAFYA · CBS · UZAKTAN ALGILAMA",
+    heroTitle: "Dünyayı <span>mekânsal verilerle</span> anlamak.",
+    heroDescription: "Coğrafya, coğrafi teknolojiler ve dünyamızı şekillendiren mekânsal örüntüler arasındaki ilişkileri keşfediyorum.",
+    heroButton: "Projeleri incele",
+    heroContact: "İletişime geç ↗",
+    heroLocation: "Türkiye'de yaşıyorum",
+    aboutHeading: "Hakkımda",
+    aboutLead: "Mekânları, örüntüleri ve süreçleri coğrafi teknolojiler aracılığıyla anlamaya odaklanan bir coğrafya mezunuyum.",
+    aboutText: "İstanbul Üniversitesi Coğrafya lisans mezunuyum ve Anadolu Üniversitesi Coğrafi Bilgi Sistemleri programında öğrenimime devam ediyorum. Derslerim ve uygulamalı projelerim aracılığıyla CBS, mekânsal veri yönetimi, uzaktan algılama ve coğrafi analiz alanlarında kendimi geliştiriyorum.",
+    aboutTextTwo: "İlgi alanlarım arasında uydu görüntüleri, mekânsal analiz, çevresel uygulamalar ve coğrafi verileri anlaşılır, anlamlı görsel bilgilere dönüştürmek bulunuyor.",
+    projectsHeading: "Seçili projeler",
+    projectsNote: "Gelişmeye devam eden coğrafi çalışmalar",
+    projectOneDescription: "Sentinel-5P TROPOMI uydu verileri kullanılarak Yeni Delhi üzerindeki azot dioksit örüntülerinin incelenmesi.",
+    projectTwoDescription: "Pasifik Ateş Çemberi odağında, 4.5 ve üzeri büyüklükteki 8.559 depremin kartografik görselleştirilmesi.",
+    projectThreeDescription: "Hastane verilerinin düzenlenmesi ve CBS tabanlı veri yönetimini içeren mekânsal veritabanı çalışması.",
+    moreProjectsTitle: "Yeni projeler eklenecek",
+    moreProjectsText: "Bu portföy yeni CBS, uzaktan algılama, haritalama ve mekânsal analiz projeleriyle gelişmeye devam edecek.",
+    moreProjectsLabel: "SÜREKLİ GÜNCELLENİR",
+    educationHeading: "Eğitim",
+    educationOne: "İstanbul Üniversitesi",
+    educationOneDetail: "Lisans · Coğrafya",
+    educationTwo: "Anadolu Üniversitesi",
+    educationTwoDetail: "Açıköğretim Fakültesi · Coğrafi Bilgi Sistemleri",
+    educationCompleted: "Tamamlandı",
+    educationOngoing: "Devam ediyor",
+    skillsHeading: "Araçlar ve yetkinlikler",
+    skillsNote: "Araçlar ve yetkinlikler mevcut öğrenim ve proje deneyimim çerçevesinde sunulmuştur.",
+    certificatesHeading: "Eğitimler ve sertifikalar",
+    certificateThree: "Uzaktan Algılamanın Temelleri",
+    inProgress: "Devam ediyor",
+    contactHeading: "Coğrafi düşünce etrafında <span>bağlantı kuralım.</span>",
+    contactText: "CBS ve uzaktan algılama alanlarında öğrenme fırsatlarına, iş birliklerine ve mesleki paylaşımlara açığım.",
+    footerText: "COĞRAFYA · CBS · UZAKTAN ALGILAMA"
   }
 };
+
 let currentLang = "en";
-const toggle = document.getElementById("langToggle");
-function setLanguage(lang){
+
+function setLanguage(lang) {
   currentLang = lang;
   document.documentElement.lang = lang;
-  document.querySelectorAll("[data-i18n]").forEach(el=>{
-    const key=el.getAttribute("data-i18n");
-    if(translations[lang][key]) el.textContent=translations[lang][key];
+
+  document.querySelectorAll("[data-i18n]").forEach((element) => {
+    const key = element.dataset.i18n;
+    const translation = translations[lang][key];
+
+    if (translation !== undefined) {
+      element.innerHTML = translation;
+    }
   });
-  document.querySelectorAll("[data-i18n-html]").forEach(el=>{
-    const key=el.getAttribute("data-i18n-html");
-    if(translations[lang][key]) el.innerHTML=translations[lang][key];
-  });
-  toggle.innerHTML = lang === "en" ? 'TR <span>↗</span>' : 'EN <span>↗</span>';
-  document.title = lang === "en" ? "Eda Augur | Geospatial Portfolio" : "Eda Augur | Coğrafi Portföy";
+
+  const toggle = document.getElementById("languageToggle");
+  if (toggle) {
+    toggle.textContent = lang === "en" ? "TR" : "EN";
+    toggle.setAttribute(
+      "aria-label",
+      lang === "en" ? "Switch to Turkish" : "Switch to English"
+    );
+  }
+
+  document.title = lang === "en"
+    ? "Eda Ugur | Geospatial Portfolio"
+    : "Eda Ugur | Coğrafi Portföy";
 }
-toggle.addEventListener("click",()=>setLanguage(currentLang==="en"?"tr":"en"));
-setLanguage("en");
+
+document.addEventListener("DOMContentLoaded", () => {
+  const toggle = document.getElementById("languageToggle");
+
+  if (toggle) {
+    toggle.addEventListener("click", () => {
+      setLanguage(currentLang === "en" ? "tr" : "en");
+    });
+  }
+
+  setLanguage("en");
+});
