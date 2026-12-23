@@ -1,75 +1,115 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b13,50:123047,100:1b5964&height=210&section=header&text=Eda%20Ugur&fontSize=58&fontColor=eaf5f4&animation=fadeIn&fontAlignY=40&desc=GIS%20%7C%20REMOTE%20SENSING%20%7C%20SPATIAL%20ANALYSIS&descAlignY=65&descSize=14" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b13,45:102638,100:1d5964&height=220&section=header&text=Eda%20U%C4%9Fur&fontSize=60&fontColor=eaf5f4&animation=fadeIn&fontAlignY=40&desc=GEOGRAPHY%20%7C%20GIS%20%7C%20REMOTE%20SENSING&descAlignY=65&descSize=14" width="100%"/>
 
 <br/>
 
-[Portfolio Website](https://edaugur.github.io/) · [GitHub](https://github.com/edaugur)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-83E0CA?style=for-the-badge&logo=googlechrome&logoColor=07111f)](https://edaugur.github.io/)
+[![GitHub](https://img.shields.io/badge/GITHUB-172638?style=for-the-badge&logo=github&logoColor=white)](https://github.com/edaugur)
 
 </div>
 
 ---
 
-### About
+## About Me
 
-I am a Geography graduate from Istanbul University and currently studying Geographic Information Systems (GIS) at Anadolu University.
+I am a Geography graduate from Istanbul University and currently pursuing my studies in Geographic Information Systems (GIS) at Anadolu University.
 
-My interests focus on geographic information systems, spatial analysis, remote sensing, satellite imagery, and geospatial databases. I aim to develop practical geospatial solutions for urban, environmental, and disaster-related applications.
+I am building my professional path at the intersection of geography and geospatial technologies, with a focus on GIS, remote sensing, spatial analysis, and digital cartography.
 
-### Projects
+My work involves applying geographical knowledge to real-world spatial problems through geospatial data processing, satellite imagery analysis, spatial database development, and map production. I aim to produce physical and thematic maps, analyze terrain and geographical patterns, monitor environmental changes using satellite data, and develop GIS-based solutions for urban and disaster-related studies.
 
-**01 — Global Earthquake Distribution | 2025**
+Through practical projects, I am strengthening my technical skills in QGIS, PostgreSQL/PostGIS, Google Earth Engine, and web mapping. I aim to transform geographic data into accurate maps, meaningful spatial analyses, and practical decision-support products.
 
-- Global mapping of earthquakes with magnitude 4.5 and above.
+My long-term objective is to specialize in GIS and remote sensing, contributing to urban planning, environmental monitoring, disaster risk assessment, and geospatial research.
+
+---
+
+## Projects
+
+**01 | Global Earthquake Distribution Map — 2025**
+
+- Global visualization of earthquake events with a magnitude of 4.5 and above.
 - Data source: USGS
 - Software: QGIS
 - Dataset: 8,559 earthquake events
+- Focus: Global earthquake distribution and spatial visualization.
 
-**02 — Ankara Hospital Spatial Database**
+**02 | Ankara Hospital Spatial Database**
 
-- Spatial database containing 134 hospital records.
+- Spatial database project involving hospital locations in Ankara.
+- Dataset: 134 hospital records.
 - Tools: PostgreSQL, PostGIS, QGIS
 - Focus: Spatial data management and location-based analysis.
 
-**03 — New Delhi NO₂ Analysis | Sentinel-5P**
+**03 | New Delhi NO₂ Analysis — Sentinel-5P TROPOMI**
 
-- Analysis of nitrogen dioxide distribution over New Delhi.
-- Satellite: Sentinel-5P TROPOMI
+- Analysis of nitrogen dioxide (NO₂) distribution over New Delhi.
+- Satellite: Sentinel-5P
+- Instrument: TROPOMI
 - Platform: Google Earth Engine
-- Focus: Remote sensing and atmospheric data analysis.
+- Focus: Satellite imagery and atmospheric data analysis.
 
-### Certificates & Training
+---
 
-- **NASA ARSET** — Fundamentals of Remote Sensing
-- **BTK Akademi** — PostGIS ile Coğrafi Veri Saklama, Sorgulama ve Analizler
-- **Esri** — ArcGIS Online
-- **OpenGIS Türkiye** — Web Harita Uygulama Geliştirme Atölyesi
-- **UNU-INWEH & UN ESCAP** — Introduction to Geospatial Data Analysis with ChatGPT and Google Earth Engine
+## Certificates & Training
 
-### Community
+- NASA ARSET — Fundamentals of Remote Sensing
+- BTK Akademi — PostGIS ile Coğrafi Veri Saklama, Sorgulama ve Analizler
+- Esri — ArcGIS Online
+- OpenGIS Türkiye — Web Harita Uygulama Geliştirme Atölyesi
+- UNU-INWEH & UN ESCAP — Introduction to Geospatial Data Analysis with ChatGPT and Google Earth Engine
 
-**OpenGIS Türkiye Community**
+---
 
-Active community member, engaging with the geospatial community and following developments in GIS, open-source geospatial technologies, and web mapping.
+## Community Involvement
 
-### Technical Skills
+**OpenGIS Türkiye Community — Active Member**
+
+As an active member of the OpenGIS Türkiye community, I participate in community activities, collaborate on geospatial initiatives, and develop GIS-based projects and practical applications.
+
+My contributions include:
+
+- Developing and contributing to GIS projects.
+- Exploring open-source geospatial technologies.
+- Working on spatial analysis and geospatial data.
+- Engaging in web mapping and community-driven geospatial initiatives.
+
+---
+
+## Technical Skills
 
 - **GIS:** QGIS, ArcGIS Online
 - **Spatial Databases:** PostgreSQL, PostGIS
 - **Remote Sensing:** Google Earth Engine, Sentinel-5P
+- **Cartography:** Physical maps, thematic maps, digital cartography
 - **Spatial Analysis:** Geospatial data processing, mapping, visualization
 - **Web Mapping:** Web GIS fundamentals
 
-### Education
+---
+
+## Education
 
 - **Istanbul University** — Bachelor's Degree in Geography
-- **Anadolu University** — Geographic Information Systems (GIS), Open Education
+- **Anadolu University** — Open Education Faculty, Geographic Information Systems (GIS)
 
 ---
 
+## Contact
+
+- **Email:** [edaerplt123@gmail.com](mailto:edaerplt123@gmail.com)
+- **GitHub:** [github.com/edaugur](https://github.com/edaugur)
+- **Portfolio:** [edaugur.github.io](https://edaugur.github.io/)
+
 <div align="center">
 
-[Portfolio](https://edaugur.github.io/) · [GitHub](https://github.com/edaugur)
+[![Email](https://img.shields.io/badge/EMAIL-83E0CA?style=for-the-badge&logo=gmail&logoColor=07111f)](mailto:edaerplt123@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-172638?style=for-the-badge&logo=github&logoColor=white)](https://github.com/edaugur)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-1d5964?style=for-the-badge&logo=googlechrome&logoColor=white)](https://edaugur.github.io/)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d5964,50:102638,100:070b13&height=100&section=footer" width="100%"/>
 
 </div>
