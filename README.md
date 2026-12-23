@@ -1,143 +1,151 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:04091a,50:0a1931,100:132f5c&height=220&section=header&text=EDA%20UGUR&fontSize=58&fontColor=e6f1ff&fontAlignY=38&desc=GEOGRAPHY%20%7C%20GIS%20%7C%20REMOTE%20SENSING&descAlignY=60&descSize=16&descColor=83e0ca" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b13,45:102638,100:1d5964&height=230&section=header&text=Eda%20Ugur&fontSize=58&fontColor=eaf5f4&animation=fadeIn&fontAlignY=38&desc=GIS%20%20%E2%80%A2%20%20REMOTE%20SENSING%20%20%E2%80%A2%20%20SPATIAL%20ANALYSIS&descAlignY=62&descSize=14&fontColor=eaf5f4" width="100%" />
 
-<br>
+<br/>
 
-<img src="https://img.shields.io/badge/GEOSPATIAL-ANALYSIS-0a1931?style=for-the-badge&logo=googleearthengine&logoColor=83e0ca" />
-<img src="https://img.shields.io/badge/SPATIAL-DATABASES-0a1931?style=for-the-badge&logo=postgresql&logoColor=83e0ca" />
-<img src="https://img.shields.io/badge/CARTOGRAPHY-QGIS-0a1931?style=for-the-badge&logo=qgis&logoColor=83e0ca" />
+<img src="https://readme-typing-svg.demolab.com?font=DM+Mono&weight=400&size=16&duration=3000&pause=1000&color=83E0CA&center=true&vCenter=true&width=650&lines=Geographic+Information+Systems;Remote+Sensing+%26+Satellite+Imagery;Spatial+Data+Analysis;Geospatial+Technologies" />
 
-<br><br>
+<br/><br/>
 
-<a href="https://edaugur.github.io/">PORTFOLIO ↗</a>
-&nbsp; · &nbsp;
-<a href="mailto:edaerplt123@gmail.com">CONTACT ↗</a>
-&nbsp; · &nbsp;
-<a href="https://www.linkedin.com/">LINKEDIN ↗</a>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-83E0CA?style=for-the-badge&logo=googlechrome&logoColor=07111f)](https://edaugur.github.io/)
+[![GitHub](https://img.shields.io/badge/GITHUB-172638?style=for-the-badge&logo=github&logoColor=white)](https://github.com/edaugur)
 
 </div>
 
 ---
 
-## 🛰️ About
+## 01 / ABOUT
 
-Geography graduate from Istanbul University and Geographic Information Systems student at Anadolu University.
+I am a Geography graduate from Istanbul University and currently studying Geographic Information Systems (GIS) at Anadolu University.
 
-Interested in geospatial technologies, satellite imagery, spatial analysis, cartography and spatial database management.
+My work and learning interests focus on geographic data, spatial analysis, remote sensing, satellite imagery, and geospatial database technologies.
 
-Currently developing practical skills through GIS projects, remote sensing workflows and geospatial data analysis.
-
----
-
-## 🌍 Selected Projects
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 01 / REMOTE SENSING
-
-**New Delhi NO₂ Analysis**
-
-Sentinel-5P TROPOMI satellite observations used to explore nitrogen dioxide patterns over New Delhi.
-
-**Technologies**
-- Google Earth Engine
-- Sentinel-5P
-- Remote Sensing
-
-<a href="https://github.com/edaugur">Explore ↗</a>
-
-</td>
-<td width="33%" valign="top">
-
-### 02 / CARTOGRAPHY
-
-**Global Earthquake Distribution**
-
-A thematic mapping project examining global earthquake distribution during 2025, with a focus on seismic patterns.
-
-**Technologies**
-- QGIS
-- USGS
-- Thematic Cartography
-
-<a href="https://github.com/edaugur">Explore ↗</a>
-
-</td>
-<td width="33%" valign="top">
-
-### 03 / SPATIAL DATABASE
-
-**Ankara Hospital Database**
-
-Spatial data organization and database management involving 134 hospital records in Ankara.
-
-**Technologies**
-- PostgreSQL
-- PostGIS
-- SQL
-- QGIS
-
-<a href="https://github.com/edaugur">Explore ↗</a>
-
-</td>
-</tr>
-</table>
+I am particularly interested in applying GIS to environmental studies, urban analysis, disaster-related research, and data-driven spatial decision-making.
 
 ---
 
-## 🧭 Technical Skills
+## 02 / SELECTED PROJECTS
 
-| Field | Technologies |
+<div align="center">
+
+### PROJECT 01 — GLOBAL EARTHQUAKE DISTRIBUTION
+
+</div>
+
+**Global Earthquake Distribution Map | 2025**
+
+A global visualization of earthquake events with a magnitude of 4.5 and above, based on USGS data.
+
+- Data source: USGS
+- Software: QGIS
+- Focus: Global earthquake distribution and spatial visualization
+- Dataset: 8,559 earthquake events
+
+---
+
+<div align="center">
+
+### PROJECT 02 — SPATIAL DATABASE
+
+</div>
+
+**Ankara Hospital Spatial Database**
+
+A spatial database project involving the organization and analysis of hospital locations in Ankara.
+
+- Study area: Ankara, Türkiye
+- Dataset: 134 hospital records
+- Tools: PostgreSQL, PostGIS, QGIS
+- Focus: Spatial data management and location-based analysis
+
+---
+
+<div align="center">
+
+### PROJECT 03 — SATELLITE REMOTE SENSING
+
+</div>
+
+**New Delhi NO₂ Analysis | Sentinel-5P TROPOMI**
+
+An atmospheric analysis using Sentinel-5P TROPOMI satellite data and Google Earth Engine, focusing on nitrogen dioxide (NO₂) distribution over New Delhi.
+
+- Study area: New Delhi, India
+- Satellite: Sentinel-5P
+- Sensor: TROPOMI
+- Platform: Google Earth Engine
+- Focus: Satellite imagery and atmospheric data analysis
+
+---
+
+## 03 / TECHNICAL TOOLKIT
+
+<div align="center">
+
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
+![ArcGIS](https://img.shields.io/badge/ArcGIS_Online-0079C1?style=for-the-badge&logo=arcgis&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-2E6E9E?style=for-the-badge&logo=postgresql&logoColor=white)
+![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge&logo=googleearth&logoColor=white)
+
+</div>
+
+| Area | Tools & Technologies |
 |---|---|
-| GIS | QGIS, ArcGIS Online |
+| Geographic Information Systems | QGIS, ArcGIS Online |
+| Spatial Databases | PostgreSQL, PostGIS |
 | Remote Sensing | Google Earth Engine, Sentinel-5P |
-| Spatial Databases | PostgreSQL, PostGIS, SQL |
-| Spatial Analysis | Vector and Raster Analysis |
-| Cartography | Thematic Mapping, Map Design |
-| Geospatial Data | Data Processing and Management |
+| Spatial Analysis | Geospatial data processing, spatial visualization |
+| Web Mapping | Web GIS fundamentals |
 
 ---
 
-## 🎓 Education
+## 04 / EDUCATION & TRAINING
 
-**Istanbul University**  
-B.A. in Geography — Completed
+**Education**
 
-**Anadolu University**  
-Geographic Information Systems — Ongoing
+- Istanbul University — Bachelor's Degree in Geography
+- Anadolu University — Geographic Information Systems (GIS), Open Education
 
----
-
-## 📜 Courses & Certifications
+**Courses & Certificates**
 
 - NASA ARSET — Fundamentals of Remote Sensing
-- BTK Akademi — PostGIS
-- Esri — ArcGIS Online Basics
+- BTK Akademi — PostGIS: Spatial Data Storage, Queries and Analysis
+- Esri — ArcGIS Online
 - OpenGIS Türkiye — Web Mapping Application Development Workshop
-- UNU-INWEH / UN ESCAP — Introduction to Geospatial Data Analysis with ChatGPT and Google Earth Engine
+- UNU-INWEH & UN ESCAP — Introduction to Geospatial Data Analysis with ChatGPT and Google Earth Engine
 
 ---
 
-## 🌌 GitHub Statistics
+## 05 / CURRENT INTERESTS
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=edaugur&show_icons=true&hide_border=true&bg_color=071024&title_color=83e0ca&icon_color=72cfe0&text_color=d6e4ff" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=edaugur&layout=compact&hide_border=true&bg_color=071024&title_color=83e0ca&text_color=d6e4ff" />
-
-</div>
+- Remote sensing and satellite imagery
+- Geographic Information Systems
+- Spatial database development
+- Urban and environmental spatial analysis
+- Disaster and risk-related geospatial studies
+- Web-based mapping applications
 
 ---
 
+## 06 / CONNECT
+
 <div align="center">
 
-**GEOGRAPHY · SPATIAL THINKING · GEOSPATIAL TECHNOLOGIES**
+<a href="https://edaugur.github.io/">
+<img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-83E0CA?style=for-the-badge&logo=googlechrome&logoColor=07111f" />
+</a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:04091a,50:0a1931,100:132f5c&height=100&section=footer" />
+<br/><br/>
+
+<a href="https://github.com/edaugur">
+<img src="https://img.shields.io/badge/GitHub-edaugur-172638?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d5964,50:102638,100:070b13&height=110&section=footer" width="100%" />
 
 </div>
