@@ -15,3 +15,4 @@ languageButton.addEventListener("click", () => {
 
   document.documentElement.lang = currentLanguage;
 });
+
