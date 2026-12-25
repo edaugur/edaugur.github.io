@@ -1,3 +1,4 @@
+
 const languageButton = document.getElementById("language");
 
 let currentLanguage = "en";
@@ -6,7 +7,7 @@ languageButton.addEventListener("click", () => {
   currentLanguage = currentLanguage === "en" ? "tr" : "en";
 
   document.querySelectorAll("[data-en]").forEach(element => {
-    element.innerHTML = element.dataset[currentLanguage];
+    element.textContent = element.dataset[currentLanguage];
   });
 
   languageButton.textContent =
@@ -14,3 +15,4 @@ languageButton.addEventListener("click", () => {
 
   document.documentElement.lang = currentLanguage;
 });
+
