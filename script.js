@@ -1,20 +1,21 @@
+const langBtn = document.getElementById("language");
+let currentLang = document.documentElement.lang === "tr" ? "tr" : "en";
 
-const languageButton = document.getElementById("language");
+function applyLanguage(lang) {
+  currentLang = lang;
+  document.documentElement.lang = lang;
 
-let currentLanguage = "en";
-
-languageButton.addEventListener("click", () => {
-  currentLanguage = currentLanguage === "en" ? "tr" : "en";
-
-  document.querySelectorAll("[data-en]").forEach(element => {
-    element.textContent = element.dataset[currentLanguage];
+  document.querySelectorAll("[data-en][data-tr]").forEach((el) => {
+    el.innerHTML = el.getAttribute(`data-${lang}`);
   });
+}
 
-  languageButton.textContent =
-    currentLanguage === "en" ? "TR / EN" : "EN / TR";
+if (langBtn) {
+  langBtn.addEventListener("click", () => {
+    applyLanguage(currentLang === "en" ? "tr" : "en");
+  });
+}
 
-  document.documentElement.lang = currentLanguage;
-});
 const copyEmailBtn = document.getElementById("copy-email");
 if (copyEmailBtn) {
   copyEmailBtn.addEventListener("click", async () => {
