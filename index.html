@@ -1,237 +1,116 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Eda Ugur | Geography, GIS, Remote Sensing and Spatial Analysis Portfolio">
-  <title>Eda Ugur | Geospatial Portfolio</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Eda Ugur | Geography, GIS and Remote Sensing Portfolio">
+<title>Eda Ugur | Geospatial Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="header">
-  <a href="#" class="logo">EU<span>.</span></a>
+<div class="noise"></div>
 
+<header class="header">
+  <a href="#" class="brand">EU<span>.</span></a>
   <nav>
     <a href="#about" data-en="About" data-tr="Hakkımda">About</a>
     <a href="#projects" data-en="Projects" data-tr="Projeler">Projects</a>
     <a href="#skills" data-en="Skills" data-tr="Yetkinlikler">Skills</a>
     <a href="#contact" data-en="Contact" data-tr="İletişim">Contact</a>
   </nav>
-
-  <button id="language">TR / EN</button>
+  <button id="language" class="lang-switch">TR / EN</button>
 </header>
 
 <main>
-
 <section class="hero">
-  <div class="orbit orbit-one"></div>
-  <div class="orbit orbit-two"></div>
-
   <div class="hero-content">
     <p class="eyebrow">GEOGRAPHY · GIS · REMOTE SENSING</p>
-
-    <h1>Mapping the world.<br><span>Understanding space.</span></h1>
-
-    <p class="intro">
-      Geography graduate working with geospatial technologies,
-      spatial analysis, satellite imagery and digital cartography.
-    </p>
-
-    <div class="hero-buttons">
-      <a href="#projects" class="primary-btn">Explore Projects ↗</a>
-      <a href="#contact" class="secondary-btn">Get in touch</a>
+    <h1>Mapping the Earth.<br><span>Analyzing Spatial Patterns.</span></h1>
+    <p class="hero-lead" data-en="Geography graduate and GIS student exploring spatial data, remote sensing and digital cartography." data-tr="Coğrafya lisans mezunu ve CBS öğrencisi olarak mekânsal veri, uzaktan algılama ve dijital kartografya alanlarında kendimi geliştiriyorum.">Geography graduate and GIS student exploring spatial data, remote sensing and digital cartography.</p>
+    <div class="hero-actions">
+      <a href="#projects" class="button button-primary" data-en="Explore Projects" data-tr="Projeleri Keşfet">Explore Projects</a>
+      <a href="#about" class="text-link" data-en="More About Me" data-tr="Hakkımda">More About Me</a>
     </div>
-
-    <p class="coordinates">
-      36.20° N &nbsp; 36.16° E <span>///</span> EARTH OBSERVATION
-    </p>
+    <div class="hero-meta">
+      <div><span>LOCATION</span><strong>Türkiye</strong></div>
+      <div><span>FOCUS</span><strong>GIS & Earth Observation</strong></div>
+    </div>
   </div>
 
-  <div class="planet">
-    <div class="planet-core"></div>
-    <div class="planet-ring"></div>
+  <div class="hero-visual">
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+    <div class="planet">
+      <div class="planet-core"></div>
+      <div class="planet-ring"></div>
+    </div>
+    <div class="satellite"></div>
   </div>
+  <div class="hero-bottom"><span>GEOSPATIAL PORTFOLIO · 2026</span><span>SCROLL TO EXPLORE ↓</span></div>
 </section>
 
-<section id="about" class="section">
+<section class="section" id="about">
   <p class="section-label">01 / PROFILE</p>
-  <h2>About <span>Me</span></h2>
-
-  <div class="about-content">
-    <p>
-      I am a Geography graduate from Istanbul University and currently
-      studying Geographic Information Systems (GIS) at Anadolu University
-      Open Education Faculty.
-    </p>
-
-    <p>
-      I work with geospatial data, spatial databases, satellite imagery
-      and digital cartography to transform geographical information into
-      meaningful maps and spatial analyses.
-    </p>
-
-    <p>
-      My practical work includes producing physical and thematic maps,
-      analyzing geographical patterns, developing spatial databases,
-      and examining environmental changes through remote sensing.
-      I use tools such as QGIS, PostgreSQL/PostGIS and Google Earth Engine.
-    </p>
-
-    <p>
-      My professional goal is to specialize in GIS and remote sensing,
-      contributing to urban planning, environmental monitoring,
-      disaster risk assessment and spatial decision-support projects.
-    </p>
+  <div class="section-content">
+    <p class="kicker">ABOUT ME</p>
+    <h2>Connecting geography<br>with <em>technology.</em></h2>
+    <p class="description" data-en="I am a Geography graduate from Istanbul University and a Geographic Information Systems student at Anadolu University Open Education Faculty. I am developing practical skills in spatial analysis, cartographic visualization and remote sensing." data-tr="İstanbul Üniversitesi Coğrafya lisans mezunuyum ve Anadolu Üniversitesi Açıköğretim Fakültesi Coğrafi Bilgi Sistemleri programında öğrenimime devam ediyorum. Mekânsal analiz, kartografik görselleştirme ve uzaktan algılama alanlarında uygulamalı becerilerimi geliştiriyorum.">I am a Geography graduate from Istanbul University and a Geographic Information Systems student at Anadolu University Open Education Faculty. I am developing practical skills in spatial analysis, cartographic visualization and remote sensing.</p>
   </div>
 </section>
 
-<section id="projects" class="section">
+<section class="section projects" id="projects">
   <p class="section-label">02 / SELECTED WORK</p>
-  <h2>Featured <span>Projects</span></h2>
-
-  <div class="project-grid">
-
-    <article class="project-card">
-      <div class="project-number">01 / REMOTE SENSING</div>
-
-      <a class="project-image-link"
-         href="https://github.com/edaugur/new-delhi-no2-remote-sensing"
-         target="_blank" rel="noopener noreferrer">
-        <img
-          class="project-visual"
-          src="https://raw.githubusercontent.com/edaugur/new-delhi-no2-remote-sensing/main/New%20Delhi%20harita.PNG"
-          alt="New Delhi Sentinel-5P NO2 analysis map"
-          loading="lazy">
-      </a>
-
-      <h3>New Delhi NO₂ Analysis</h3>
-
-      <p>
-        Satellite-based analysis of nitrogen dioxide distribution
-        over New Delhi using Sentinel-5P TROPOMI and Google Earth Engine.
-      </p>
-
-      <div class="tags">
-        <span>Google Earth Engine</span>
-        <span>Sentinel-5P</span>
-        <span>Remote Sensing</span>
-      </div>
-
-      <a href="https://github.com/edaugur/new-delhi-no2-remote-sensing"
-         target="_blank" rel="noopener noreferrer">Explore project ↗</a>
-    </article>
-
-    <article class="project-card">
-      <div class="project-number">02 / CARTOGRAPHY</div>
-
-      <a class="project-image-link"
-         href="https://github.com/edaugur/global-earthquake-distribution-2025"
-         target="_blank" rel="noopener noreferrer">
-        <img
-          class="project-visual"
-          src="https://raw.githubusercontent.com/edaugur/global-earthquake-distribution-2025/main/R%C4%B0NG%20OF%20F%C4%B0RE%202025.png"
-          alt="2025 Pacific Ring of Fire earthquake distribution map"
-          loading="lazy">
-      </a>
-
-      <h3>Global Earthquake Distribution</h3>
-
-      <p>
-        QGIS cartographic visualization of 8,559 earthquake events
-        with a magnitude of 4.5 and above in the Pacific Ring of Fire during 2025.
-      </p>
-
-      <div class="tags">
-        <span>QGIS</span>
-        <span>USGS</span>
-        <span>Cartography</span>
-      </div>
-
-      <a href="https://github.com/edaugur/global-earthquake-distribution-2025"
-         target="_blank" rel="noopener noreferrer">Explore project ↗</a>
-    </article>
-
-    <article class="project-card">
-      <div class="project-number">03 / SPATIAL DATABASE</div>
-
-      <a class="project-image-link"
-         href="https://github.com/edaugur/ankara-hospitals-gis"
-         target="_blank" rel="noopener noreferrer">
-        <img
-          class="project-visual"
-          src="https://raw.githubusercontent.com/edaugur/ankara-hospitals-gis/main/1.PNG"
-          alt="Ankara hospitals GIS map"
-          loading="lazy">
-      </a>
-
-      <h3>Ankara Hospital Spatial Database</h3>
-
-      <p>
-        Spatial database coursework involving hospital locations in Ankara,
-        with spatial data organization and location-based queries.
-      </p>
-
-      <div class="tags">
-        <span>PostgreSQL</span>
-        <span>PostGIS</span>
-        <span>QGIS</span>
-      </div>
-
-      <a href="https://github.com/edaugur/ankara-hospitals-gis"
-         target="_blank" rel="noopener noreferrer">Explore project ↗</a>
-    </article>
-
+  <div class="section-content">
+    <p class="kicker">GIS & REMOTE SENSING</p>
+    <h2>Selected <em>Projects.</em></h2>
+    <div class="project-grid">
+      <article class="project-card">
+        <div class="project-visual">NO₂</div>
+        <p class="project-type">REMOTE SENSING · GEE</p>
+        <h3>New Delhi NO₂ Analysis</h3>
+        <p>Sentinel-5P TROPOMI observations and Google Earth Engine analysis of nitrogen dioxide over New Delhi, November 2023.</p>
+        <a href="https://github.com/edaugur/new-delhi-no2-remote-sensing" target="_blank">VIEW PROJECT ↗</a>
+      </article>
+      <article class="project-card">
+        <div class="project-visual">M4.5+</div>
+        <p class="project-type">CARTOGRAPHY · QGIS</p>
+        <h3>Global Earthquake Distribution · 2025</h3>
+        <p>QGIS visualization of 8,559 earthquakes with magnitude 4.5 and above, focused on the Pacific Ring of Fire.</p>
+        <a href="https://github.com/edaugur/global-earthquake-distribution-2025" target="_blank">VIEW PROJECT ↗</a>
+      </article>
+      <article class="project-card">
+        <div class="project-visual">GIS</div>
+        <p class="project-type">SPATIAL DATABASE · POSTGIS</p>
+        <h3>Ankara Hospitals GIS</h3>
+        <p>A spatial data management and mapping study using QGIS, PostgreSQL and PostGIS.</p>
+        <a href="https://github.com/edaugur/ankara-hospitals-gis" target="_blank">VIEW PROJECT ↗</a>
+      </article>
+    </div>
   </div>
 </section>
 
-<section id="skills" class="section">
-  <p class="section-label">03 / TECHNICAL PROFILE</p>
-  <h2>Tools & <span>Capabilities</span></h2>
-
-  <div class="skills-grid">
-    <div class="skill">QGIS</div>
-    <div class="skill">ArcGIS Online</div>
-    <div class="skill">PostgreSQL</div>
-    <div class="skill">PostGIS</div>
-    <div class="skill">Google Earth Engine</div>
-    <div class="skill">Sentinel-5P</div>
-    <div class="skill">Remote Sensing</div>
-    <div class="skill">Spatial Analysis</div>
-    <div class="skill">SQL</div>
-    <div class="skill">Digital Cartography</div>
-    <div class="skill">Thematic Mapping</div>
-    <div class="skill">Web GIS Fundamentals</div>
+<section class="section" id="skills">
+  <p class="section-label">03 / CAPABILITIES</p>
+  <div class="section-content">
+    <p class="kicker">TOOLS & METHODS</p>
+    <h2>Geospatial <em>Toolkit.</em></h2>
+    <div class="skills-grid">
+      <span>QGIS</span><span>PostgreSQL</span><span>PostGIS</span><span>Google Earth Engine</span>
+      <span>Remote Sensing</span><span>Spatial Analysis</span><span>Cartography</span><span>Satellite Data</span>
+    </div>
   </div>
 </section>
 
-<section id="contact" class="section contact">
-  <p class="section-label">04 / CONNECTION</p>
-  <h2>Let's map the <span>future.</span></h2>
-
-  <p>
-    Open to GIS, remote sensing, spatial analysis and
-    geospatial collaboration opportunities.
-  </p>
-
-  <a class="primary-btn" href="mailto:edaerplt123@gmail.com">Contact Me ↗</a>
-
-  <div class="social-links">
-    <a href="mailto:edaerplt123@gmail.com">Email ↗</a>
-    <a href="https://github.com/edaugur" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-    <a href="https://www.linkedin.com/in/eda-u%C4%9Fur-b24557447/"
-       target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-  </div>
-</section>
-
-</main>
-
-<footer>© 2026 EDA UĞUR · GEOSPATIAL PORTFOLIO</footer>
-  
-
-<script src="script.js"></script>
-</body>
-</html>
+<section class="section" id="contact">
+  <p class="section-label">04 / CONTACT</p>
+  <div class="section-content">
+    <p class="kicker">GET IN TOUCH</p>
+    <h2>Let's explore<br><em>spatial possibilities.</em></h2>
+    <p class="description">Open to learning, collaboration and opportunities in GIS and remote sensing.</p>
+    <div class="contact-links">
+      <a href="mailto:edaerplt123@gmail.com">EMAIL ↗</a>
+      <a href="https
