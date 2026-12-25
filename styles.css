@@ -558,3 +558,8 @@ animation-iteration-count:1!important;
 scroll-behavior:auto!important;
 }
 }
+.hero-content { position: relative; z-index: 10; }
+.hero h1 { letter-spacing: -2px; }
+@media (max-width: 1050px) {
+  .map-scene { opacity: .28; pointer-events: none; }
+}
